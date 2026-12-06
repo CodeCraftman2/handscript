@@ -18,19 +18,19 @@
 
 ---
 
-## ✨ Features
+##  Features
 
-- 📝 **AI-Powered Transcription** — Uses Google Gemini 2.5 Flash to accurately transcribe handwritten notes
-- 🔢 **LaTeX Math Support** — Renders mathematical equations beautifully using KaTeX
-- 📄 **PDF Generation** — Creates professional, formatted PDF documents
-- 📧 **Email Delivery** — Sends completed PDFs directly to your inbox
-- ⚡ **Async Processing** — Handles multi-page documents with parallel processing
-- 🎨 **Modern UI** — Clean, responsive interface with glassmorphism design
-- 🏠 **Local Dev Mode** — Run locally with just a Gemini API key (no external services needed!)
+-  **AI-Powered Transcription** — Uses Google Gemini 2.5 Flash to accurately transcribe handwritten notes
+-  **LaTeX Math Support** — Renders mathematical equations beautifully using KaTeX
+-  **PDF Generation** — Creates professional, formatted PDF documents
+-  **Email Delivery** — Sends completed PDFs directly to your inbox
+-  **Async Processing** — Handles multi-page documents with parallel processing
+-  **Modern UI** — Clean, responsive interface with glassmorphism design
+-  **Local Dev Mode** — Run locally with just a Gemini API key (no external services needed!)
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -60,9 +60,9 @@ GEMINI_API_KEY=your_gemini_api_key
 ```
 
 The app will automatically:
-- ✅ Use **in-memory storage** instead of Redis
-- ✅ Use **local filesystem** (`public/uploads/`) instead of B2 cloud storage
-- ✅ Bypass QStash and process requests directly
+-  Use **in-memory storage** instead of Redis
+-  Use **local filesystem** (`public/uploads/`) instead of B2 cloud storage
+-  Bypass QStash and process requests directly
 
 ### Run Locally
 
@@ -76,7 +76,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 🔑 Get Free API Keys
+##  Get Free API Keys
 
 All required services offer generous free tiers!
 
@@ -99,7 +99,7 @@ All required services offer generous free tiers!
 4. Copy `keyID`, `applicationKey`, and note your bucket endpoint
 
 <details>
-<summary><strong>📦 B2 CORS Configuration (Required)</strong></summary>
+<summary><strong> B2 CORS Configuration (Required)</strong></summary>
 
 Update your bucket's CORS rules:
 ```json
@@ -139,7 +139,7 @@ Update your bucket's CORS rules:
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 ### Deploy to Vercel
 
@@ -172,7 +172,7 @@ Update your bucket's CORS rules:
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
@@ -212,7 +212,7 @@ Update your bucket's CORS rules:
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 npm test
@@ -220,7 +220,7 @@ npm test
 
 ---
 
-## 📄 License
+##  License
 
 MIT © [harrrshall](https://github.com/harrrshall)
 
